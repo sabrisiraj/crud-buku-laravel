@@ -1,59 +1,72 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+CRUD Buku Laravel
+Deskripsi
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+Project ini adalah aplikasi CRUD (Create, Read, Update, Delete) sederhana berbasis web yang dibuat menggunakan Laravel, PHP, dan MySQL.
+Aplikasi ini digunakan untuk mengelola data buku seperti judul, penulis, dan harga.
 
-## About Laravel
+Project ini dibuat sebagai latihan sekaligus memenuhi tugas pembuatan aplikasi CRUD menggunakan framework Laravel.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Teknologi yang Digunakan
+* **Laravel 12** → Framework PHP
+* **PHP 8+** → Bahasa pemrograman
+* **MySQL** → Database
+* **XAMPP** → Web server lokal
+* **Blade Template** → Template engine Laravel
+* **Git & GitHub** → Version control & repository
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Fitur Aplikasi
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+Tambah data buku
+Menampilkan daftar buku
+Edit data buku
+Hapus data buku
 
-## Learning Laravel
+Struktur Halaman
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+* `/buku` → Menampilkan data buku
+* `/buku/create` → Halaman tambah buku
+* `/buku/{id}/edit` → Halaman edit buku
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+Cara Instalasi & Menjalankan Project
+1. Clone Repository
+git clone https://github.com/sabrisiraj/crud-buku-laravel.git
 
-## Laravel Sponsors
+2. Masuk ke Folder Project
+cd crud-buku-laravel
+3. Install Dependency
+composer install
+4. Copy File Environment
+cp .env.example .env
+5. Setting Database
+Buka file `.env`, lalu ubah bagian ini sesuai database kamu:
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+DB_DATABASE=aplikasi_crud_buku
+DB_USERNAME=root
+DB_PASSWORD=
+6. Generate Key Laravel
+php artisan key:generate
+7. Migrasi Database
+php artisan migrate
+8. Jalankan Server
+php artisan serve
+9. Buka di Browser
+http://127.0.0.1:8000/buku
+Tampilan Aplikasi
+Tambahkan screenshot di sini (opsional)
+Catatan
 
-### Premium Partners
+* Pastikan **XAMPP (Apache & MySQL)** sudah berjalan
+* Pastikan database sudah dibuat di phpMyAdmin
+* File `.env` tidak ikut di-upload ke GitHub (keamanan)
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
 
-## Contributing
+Author
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+**Sabri Siraj**
+GitHub: https://github.com/sabrisiraj
 
-## Code of Conduct
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Penutup
 
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Project ini merupakan implementasi dasar dari konsep CRUD menggunakan Laravel.
+Diharapkan project ini dapat membantu memahami dasar pengembangan web menggunakan framework Laravel.
